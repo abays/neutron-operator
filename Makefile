@@ -53,7 +53,7 @@ OPERATOR_SDK_VERSION ?= v1.42.3
 # Image URL to use all building/pushing image targets
 IMG ?= quay.io/openstack-k8s-operators/neutron-operator:latest
 # ENVTEST_K8S_VERSION refers to the version of kubebuilder assets to be downloaded by envtest binary.
-ENVTEST_K8S_VERSION = 1.33
+ENVTEST_K8S_VERSION = 1.35
 
 SETUP_ENVTEST_VERSION ?= release-0.22
 
